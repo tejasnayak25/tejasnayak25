@@ -1,39 +1,44 @@
 [![Tejas Nayak — Full-stack engineer and AI developer from Karnataka, India. Building since 2021.](assets/tejas.svg)](https://tejasnayak.me)
 
-**[Portfolio ↗](https://tejasnayak.me)** &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/tejas-nayak-3110a7220/) &nbsp; / &nbsp; [Kaggle](https://www.kaggle.com/tejasnayak25) &nbsp; / &nbsp; [Try DACMI ↗](https://app.dacmi.in)
+<p align="center"><a href="https://tejasnayak.me"><img src="assets/portfolio.svg" width="32%" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/tejas-nayak-3110a7220/"><img src="assets/linkedin.svg" width="32%" alt="LinkedIn" /></a> <a href="https://www.kaggle.com/tejasnayak25"><img src="assets/kaggle.svg" width="32%" alt="Kaggle" /></a></p>
 
-I wrote my first HTML in 10th grade. These days, I’m working on two questions I keep coming back to.
+I’m **Tejas**, a full-stack developer from Karnataka. I wrote my first HTML in 10th grade. These days I split my time between building AI memory at **DACMI**, shipping Android features at **Giddly**, and developing **VNSutra**, my visual novel game engine.
 
-**Why do I have to explain my project every time I switch AI tools?**  
-**How much life can I give a character drawn in a single image?**
+![Four hackathon wins, ₹5 lakh in NAIN 2.0 funding for SoilSense, and a 2027 graduation](assets/record.svg)
 
-The first led me to **DACMI**. The second has me building a **2.5D engine** for visual novels. In between, I ship Android features and Go APIs at **Giddly**.
+[![DACMI — Memory across AI tools. FastAPI, SQLite and MCP.](assets/dacmi.svg)](https://app.dacmi.in)
 
-**4× hackathon winner** &nbsp; · &nbsp; **₹5 lakh in NAIN 2.0 funding for SoilSense** &nbsp; · &nbsp; **Graduating June 2027**
+**Why explain a project from scratch every time you switch assistants?** [DACMI](https://app.dacmi.in) combines keyword and semantic search, shows where answers came from, and lets you give another tool temporary access through MCP.
 
-## 01 &nbsp; Selected builds
+<details>
+<summary><strong>Engineering note · How I cut the cost of storing memories</strong></summary>
 
-### [DACMI ↗](https://app.dacmi.in) &nbsp; / &nbsp; Memory across AI tools
+I moved from Neo4j to an encrypted SQLite database per tenant. That brought the cost of the memory store down to roughly **1/65 of what it was**. I also took on a problem the database used to handle for me. What happens if two requests try to save different versions of the same file?
 
-I’m building a shared memory layer so you can pick up a project in another assistant and decide which context goes with it. DACMI combines semantic search with exact keyword matches, cites its sources, and gives connected tools time-limited access through MCP.
+I use a Redis lock to coordinate writes and a generation check in Cloud Storage to stop an older copy from overwriting a newer one.
 
-**One engineering decision I’d make again** was moving from Neo4j to encrypted SQLite databases, one per tenant. That brought the cost of running the memory store down to roughly **1/65 of what it was**. The trade-off was taking on write coordination and recovery myself.
+</details>
 
-`Python` `FastAPI` `SQLite` `FTS5` `sqlite-vec` `PostgreSQL` `Cloud Run` `MCP`
+![VNSutra — Visual novel game engine for desktop and mobile](assets/vnsutra.svg)
 
-### VNSutra &nbsp; / &nbsp; From a drawing to a performance
+**What happens if the player stays silent?** In VNSutra, a writer can turn that choice into a different scene, change a character’s expression, or take the story down another path.
 
-I’m building tools for visual novel creators to rig illustrated characters, animate expressions, and stage scenes in 2.5D. The detail I’m chasing right now is a convincing blink. A rig that works beautifully on one artist’s eyes can fall apart on another’s.
+I’m building the engine to bring branching dialogue, 2.5D scene composition, and character animation into one workflow, with exports for desktop and mobile. One detail I’m working on is getting a character to blink without losing the artist’s linework.
 
-`TypeScript` `PixiJS` `WebGL` `2.5D animation`
+[![PrintIn — QR-based printing with Next.js, Tauri and Redis](assets/printin.svg)](https://printin.buildwithtba.in)
 
-### [PrintIn ↗](https://printin.buildwithtba.in) &nbsp; / &nbsp; A shorter queue at the print shop
+**About 5 minutes to 5 seconds.** That’s how much the wait dropped in a [PrintIn](https://printin.buildwithtba.in) field trial. Students scan a QR code, upload a file, and choose their settings. A Windows app handles the queue at the counter.
 
-Scan a QR code, upload a document, choose print settings, and get a token. A Windows app handles the print queue at the counter. In a field trial, the wait dropped from **about 5 minutes to 5 seconds**.
+![Project archive — six builds](assets/archive.svg)
 
-`Next.js` `Tauri` `Redis` `Azure Blob Storage`
+<p align="center"><img src="assets/fest.svg" width="49%" alt="Varnothsava · 20+ events and 500+ participants" /> <a href="https://github.com/tejasnayak25/brain-tumor-segmentation"><img src="assets/brain.svg" width="49%" alt="Brain tumor segmentation with PyTorch and MONAI" /></a></p>
 
-## 02 &nbsp; More from the workbench
+<p align="center"><a href="https://github.com/tejasnayak25/3dmeet"><img src="assets/meet.svg" width="49%" alt="3Dmeet · real-time avatar meetings" /></a> <a href="https://github.com/tejasnayak25/sitescan"><img src="assets/scan.svg" width="49%" alt="Sitescan · AI web auditing" /></a></p>
+
+<p align="center"><a href="https://github.com/tejasnayak25/manjari"><img src="assets/manjari.svg" width="49%" alt="Manjari · language learning" /></a> <img src="assets/soil.svg" width="49%" alt="SoilSense · ESP32 and multispectral sensing" /></p>
+
+<details>
+<summary><strong>Inside the six projects</strong></summary>
 
 | Project | What I built |
 | --- | --- |
@@ -42,22 +47,33 @@ Scan a QR code, upload a document, choose print settings, and get a token. A Win
 | **[3Dmeet](https://github.com/tejasnayak25/3dmeet)** | A browser meeting room where MediaPipe tracks expressions and movement to animate 3D avatars in real time. |
 | **[Sitescan](https://github.com/tejasnayak25/sitescan)** | A Puppeteer-based website auditor that uses Gemini to suggest fixes for accessibility, performance, SEO, and security issues. |
 | **[Manjari](https://github.com/tejasnayak25/manjari)** | A language-learning app with Gemini-generated quizzes and progress tracking in Firebase. |
+| **SoilSense** | Our team secured **₹5 lakh in NAIN 2.0 funding** to explore soil analysis with an ESP32 and a multispectral sensor. |
 
-## 03 &nbsp; Experience
+</details>
 
-**Giddly** &nbsp; / &nbsp; Software Developer Intern &nbsp; · &nbsp; Dec 2025 – Present
+![Experience — two internships](assets/experience.svg)
 
-I’ve shipped **10+ React Native features** for Android and built **30+ REST endpoints** in Go. My work spans ticketing, QR attendance, authentication, and keeping the app in sync with PostgreSQL-backed services.
+![Giddly · Android and Go · Dec 2025 to present](assets/job0.svg)
 
-**WAKUWAKU Studio** &nbsp; / &nbsp; Front-End Developer Intern &nbsp; · &nbsp; Mar – Apr 2025
+**Software Developer Intern at Giddly** · I’ve shipped **10+ React Native features** and built **30+ REST endpoints** in Go for ticketing, QR attendance, authentication, and data sync.
 
-I worked on [comicstrick.art](https://comicstrick.art), fixing UI bugs and improving performance across pages built with Nuxt.js, Three.js, and Tailwind CSS.
+![WAKUWAKU Studio · Frontend · March to April 2025](assets/job1.svg)
 
-## 04 &nbsp; Beyond the code
+**Front-End Developer Intern at WAKUWAKU Studio** · I fixed UI bugs and improved performance on [comicstrick.art](https://comicstrick.art) using Nuxt.js, Three.js, and Tailwind CSS.
 
-- **SoilSense** — Secured ₹5 lakh in NAIN 2.0 funding for an agriculture project using an ESP32 and a multispectral sensor to study soil.
-- **Hackathons** — Won MedhaDrishti at Yugma TechFest 2.0, Monaithon, Plasma 2K24, and my college techfest hackathon. Placed second at Hacknight 2024.
-- **Community** — As co-head of CodeTroopers and technical lead of my college’s open-source community, I help students build their first projects. I’ve led **5+ workshops for 150+ students** and helped organize two hackathons with **100+ participants**.
+![Beyond the screen — awards and community](assets/community.svg)
+
+![5+ workshops, 150+ students and 100+ hackathon participants](assets/teaching.svg)
+
+I co-lead **CodeTroopers** and serve as technical lead of my college’s open-source community. I’ve taught **150+ students** across workshops on web development, object detection, and OCR. I also helped organize Hackotsava and a mini hackathon.
+
+**Four first places** · MedhaDrishti at Yugma TechFest 2.0, Monaithon, Plasma 2K24, and my college techfest hackathon. I also placed second at Hacknight 2024.
+
+![Toolkit — code and design](assets/tools.svg)
+
+<p align="center"><img src="assets/kit0.svg" width="49%" alt="Interfaces · React, Next.js, React Native" /> <img src="assets/kit1.svg" width="49%" alt="Services · Go, FastAPI, Node.js" /></p>
+
+<p align="center"><img src="assets/kit2.svg" width="49%" alt="Data · PostgreSQL, SQLite, Redis" /> <img src="assets/kit3.svg" width="49%" alt="Graphics and AI · WebGL, PyTorch, MONAI" /></p>
 
 <details>
 <summary><strong>Languages, frameworks &amp; tools</strong></summary>
@@ -73,19 +89,8 @@ I worked on [comicstrick.art](https://comicstrick.art), fixing UI bugs and impro
 
 </details>
 
-<details>
-<summary><strong>Education &amp; GitHub activity</strong></summary>
+**B.E. Computer Science & Engineering** · SMVITM · Class of June 2027 · **8.86/10 CGPA**
 
-**B.E. in Computer Science & Engineering** · 2023–2027  
-Shri Madhwa Vadiraja Institute of Technology and Management · CGPA **8.86/10**
-
-<img src="https://github-readme-stats.vercel.app/api?username=tejasnayak25&amp;show_icons=true&amp;hide_border=true&amp;bg_color=111110&amp;title_color=ff592c&amp;icon_color=ff592c&amp;text_color=fff5df" width="55%" alt="Tejas's GitHub activity" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejasnayak25&amp;layout=compact&amp;hide_border=true&amp;bg_color=111110&amp;title_color=ff592c&amp;text_color=fff5df" width="42%" alt="Languages in public repositories" />
-
-</details>
-
----
-
-**Working on AI memory, developer tools, or interactive storytelling?** [Tell me what you’re building. ↗](https://www.linkedin.com/in/tejas-nayak-3110a7220/)
+[![What are you building? Let's talk on LinkedIn.](assets/close.svg)](https://www.linkedin.com/in/tejas-nayak-3110a7220/)
 
 [![Visit tejasnayak.me](assets/signature.svg)](https://tejasnayak.me)
