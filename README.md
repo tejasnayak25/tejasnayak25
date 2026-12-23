@@ -2,32 +2,57 @@
 
 <p align="center"><a href="https://tejasnayak.me"><img src="assets/portfolio.svg" width="32%" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/tejas-nayak-3110a7220/"><img src="assets/linkedin.svg" width="32%" alt="LinkedIn" /></a> <a href="https://www.kaggle.com/tejasnayak25"><img src="assets/kaggle.svg" width="32%" alt="Kaggle" /></a></p>
 
-I’m **Tejas**, a full-stack developer from Karnataka. I wrote my first HTML in 10th grade. These days I split my time between building AI memory at **DACMI**, shipping Android features at **Giddly**, and developing **VNSutra**, my visual novel game engine.
+<h3 align="center">I wrote my first HTML in 10th grade.</h3>
+
+<p align="center">Now I build Android apps and Go services at <strong>Giddly</strong>.<br>My own projects range from AI memory to a visual novel game engine.</p>
 
 ![Four hackathon wins, ₹5 lakh in NAIN 2.0 funding for SoilSense, and a 2027 graduation](assets/record.svg)
 
-[![DACMI — Memory across AI tools. FastAPI, SQLite and MCP.](assets/dacmi.svg)](https://app.dacmi.in)
+<br>
 
-**Why explain a project from scratch every time you switch assistants?** [DACMI](https://app.dacmi.in) combines keyword and semantic search, shows where answers came from, and lets you give another tool temporary access through MCP.
+[![DACMI — Your project memory across AI tools](assets/dacmi.svg)](https://app.dacmi.in)
 
-<details>
-<summary><strong>Engineering note · How I cut the cost of storing memories</strong></summary>
+<h3><img src="assets/star.svg" alt="" width="24" height="24" align="middle" />&nbsp; I got tired of briefing every AI assistant.</h3>
 
-I moved from Neo4j to an encrypted SQLite database per tenant. That brought the cost of the memory store down to roughly **1/65 of what it was**. I also took on a problem the database used to handle for me. What happens if two requests try to save different versions of the same file?
+I built **DACMI** so I could switch tools without explaining the project all over again. You decide what to save and which assistants get to use it.
 
-I use a Redis lock to coordinate writes and a generation check in Cloud Storage to stop an older copy from overwriting a newer one.
+> **A week later, in another chat**  
+> *“What did we decide about the free plan, and why?”*
 
-</details>
+The new assistant can pick up the decision and the reasoning behind it from your saved project notes.
 
-![VNSutra — Visual novel game engine for desktop and mobile](assets/vnsutra.svg)
+<p align="right"><a href="https://app.dacmi.in"><strong>Try DACMI ↗</strong></a></p>
 
-**What happens if the player stays silent?** In VNSutra, a writer can turn that choice into a different scene, change a character’s expression, or take the story down another path.
+<br>
 
-I’m building the engine to bring branching dialogue, 2.5D scene composition, and character animation into one workflow, with exports for desktop and mobile. One detail I’m working on is getting a character to blink without losing the artist’s linework.
+![VNSutra — A visual novel game engine for composing and animating scenes in 2.5D](assets/vnsutra.svg)
 
-[![PrintIn — QR-based printing with Next.js, Tauri and Redis](assets/printin.svg)](https://printin.buildwithtba.in)
+<h3 align="center">The player stops to read. The scene keeps moving.</h3>
 
-**About 5 minutes to 5 seconds.** That’s how much the wait dropped in a [PrintIn](https://printin.buildwithtba.in) field trial. Students scan a QR code, upload a file, and choose their settings. A Windows app handles the queue at the counter.
+<img src="assets/layers.svg" alt="" width="24" height="24" align="middle" />&nbsp; **Depth**  
+In **VNSutra**, creators place characters, scenery, and foreground artwork at different depths to compose a 2.5D scene.
+
+<img src="assets/wind.svg" alt="" width="24" height="24" align="middle" />&nbsp; **Motion**  
+A character breathes and sways. A gust lifts a strand of hair and pulls at the hem of a coat. The wind passes, and the fabric settles.
+
+<img src="assets/play.svg" alt="" width="24" height="24" align="middle" />&nbsp; **Story**  
+Creators connect scenes through branching dialogue and export the finished game for **desktop and mobile**.
+
+<br>
+
+[![PrintIn — Send a print job from your phone](assets/printin.svg)](https://printin.buildwithtba.in)
+
+<h3><img src="assets/slash.svg" alt="" width="24" height="24" align="middle" />&nbsp; Two sides of the print counter</h3>
+
+**Student** &nbsp; / &nbsp; Scan the QR code, upload a file, choose the print settings, and get a token.
+
+**Operator** &nbsp; / &nbsp; Print directly from the queue. Each document arrives with the student’s settings attached.
+
+<p align="center"><strong>Approximate wait at the counter · PrintIn field trial</strong></p>
+
+[![The wait dropped from about 5 minutes to 5 seconds with PrintIn.](assets/wait.svg)](https://printin.buildwithtba.in)
+
+<br>
 
 ![Project archive — six builds](assets/archive.svg)
 
@@ -51,23 +76,47 @@ I’m building the engine to bring branching dialogue, 2.5D scene composition, a
 
 </details>
 
+<br>
+
 ![Experience — two internships](assets/experience.svg)
 
 ![Giddly · Android and Go · Dec 2025 to present](assets/job0.svg)
 
-**Software Developer Intern at Giddly** · I’ve shipped **10+ React Native features** and built **30+ REST endpoints** in Go for ticketing, QR attendance, authentication, and data sync.
+<h3><img src="assets/steps.svg" alt="" width="24" height="24" align="middle" />&nbsp; Software Developer Intern</h3>
+
+**10+ React Native features** &nbsp; · &nbsp; **30+ REST endpoints in Go**
+
+I worked on both sides of event check-in, from the Android screens used to scan tickets to the services that record attendance.
+
+<br>
 
 ![WAKUWAKU Studio · Frontend · March to April 2025](assets/job1.svg)
 
-**Front-End Developer Intern at WAKUWAKU Studio** · I fixed UI bugs and improved performance on [comicstrick.art](https://comicstrick.art) using Nuxt.js, Three.js, and Tailwind CSS.
+<h3><img src="assets/slash.svg" alt="" width="24" height="24" align="middle" />&nbsp; Front-End Developer Intern</h3>
 
-![Beyond the screen — awards and community](assets/community.svg)
+I fixed interface bugs and improved page performance on [comicstrick.art](https://comicstrick.art), working across Nuxt.js, Three.js, and Tailwind CSS.
 
-![5+ workshops, 150+ students and 100+ hackathon participants](assets/teaching.svg)
+<br>
 
-I co-lead **CodeTroopers** and serve as technical lead of my college’s open-source community. I’ve taught **150+ students** across workshops on web development, object detection, and OCR. I also helped organize Hackotsava and a mini hackathon.
+![On campus — Community](assets/community.svg)
 
-**Four first places** · MedhaDrishti at Yugma TechFest 2.0, Monaithon, Plasma 2K24, and my college techfest hackathon. I also placed second at Hacknight 2024.
+I co-lead **CodeTroopers**, our department’s technical club, and serve as **technical lead** of my college’s open-source community. I also helped organize **Hackathon Premier League (HPL)**, Hackotsava, and a mini hackathon.
+
+<p align="center"><img src="assets/classes.svg" width="49%" alt="I led 10+ workshops for 150+ students on web development, YOLO and OCR." /> <img src="assets/events.svg" width="49%" alt="I helped organize Hackotsava, a mini hackathon, and Hackathon Premier League (HPL) for 100+ participants." /></p>
+
+<br>
+
+![Hackathons — Four wins](assets/wins.svg)
+
+[![First place at MedhaDrishti, Yugma TechFest 2.0, JNNCE. A 24-hour brain tumor segmentation challenge.](assets/winner.svg)](https://github.com/tejasnayak25/brain-tumor-segmentation)
+
+Our team, **Schrodinger’s Code**, built a [PyTorch and MONAI pipeline](https://github.com/tejasnayak25/brain-tumor-segmentation) to outline tumor regions in 3D MRI scans. We worked with BraTS 2020 and scans supplied by the organizers.
+
+<p align="center"><img src="assets/mona.svg" width="49%" alt="First place · Monaithon, JNNCE" /> <img src="assets/plasma.svg" width="49%" alt="First place · Plasma 2K24, JNNCE" /></p>
+
+<p align="center"><img src="assets/college.svg" width="49%" alt="First place · College Techfest Hackathon" /> <img src="assets/night.svg" width="49%" alt="Second place · Hacknight 2024, Sahyadri Engineering College" /></p>
+
+<br>
 
 ![Toolkit — code and design](assets/tools.svg)
 
@@ -89,7 +138,7 @@ I co-lead **CodeTroopers** and serve as technical lead of my college’s open-so
 
 </details>
 
-**B.E. Computer Science & Engineering** · SMVITM · Class of June 2027 · **8.86/10 CGPA**
+<p align="center"><strong>B.E. Computer Science &amp; Engineering</strong><br>SMVITM &nbsp; / &nbsp; June 2027 &nbsp; / &nbsp; 8.86 CGPA</p>
 
 [![What are you building? Let's talk on LinkedIn.](assets/close.svg)](https://www.linkedin.com/in/tejas-nayak-3110a7220/)
 
